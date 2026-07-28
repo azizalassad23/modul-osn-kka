@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modul OSN KKA — Persiapan OSN Kecerdasan Artifisial</title>
+<meta name="description" content="Modul belajar Kecerdasan Artifisial untuk persiapan OSN/IOAI: dari dasar machine learning sampai transformer, lengkap dengan latihan koding Python langsung di browser.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body class="halaman-depan">
+
+<header class="bar">
+  <a class="bar__merek" href="index.html">
+    <span class="bar__tanda">◆</span>
+    <span>Modul OSN KKA</span>
+  </a>
+  <div class="bar__aksi">
+    <button class="tombol-ikon" id="tombol-tema" title="Ganti mode terang/gelap" aria-label="Ganti mode terang/gelap">◐</button>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <p class="hero__label">Modul persiapan · OSN &amp; IOAI Kecerdasan Artifisial</p>
+    <h1 class="hero__judul">Belajar AI sampai <em>paham</em>,<br>bukan sekadar hafal.</h1>
+    <p class="hero__teks">
+      Empat topik besar silabus IOAI, dijelaskan pelan-pelan dari nol, dengan kode Python
+      yang bisa kamu jalankan dan utak-atik langsung di halaman ini. Tidak ada instalasi,
+      tidak ada setup — cukup buka dan mulai.
+    </p>
+    <div class="hero__stat" id="hero-stat"></div>
+  </section>
+
+  <section class="daftar-topik" id="daftar-topik" aria-label="Daftar topik"></section>
+
+  <section class="cara">
+    <h2 class="cara__judul">Cara pakainya</h2>
+    <ol class="cara__langkah">
+      <li>
+        <span class="cara__nomor">1</span>
+        <h3>Baca materinya dulu</h3>
+        <p>Tiap topik dibagi jadi bagian-bagian kecil. Setiap konsep selalu ditemani contoh kode
+           yang bisa langsung kamu jalankan di dalam teks — pencet <em>Jalankan</em>, lihat hasilnya, ubah angkanya, jalankan lagi.</p>
+      </li>
+      <li>
+        <span class="cara__nomor">2</span>
+        <h3>Kerjakan latihannya</h3>
+        <p>Di bawah materi ada tombol menuju ruang latihan: soal di kiri, editor kode di kanan.
+           Kodemu dijalankan pakai Python sungguhan (lewat Pyodide), lalu diperiksa otomatis dengan beberapa uji kasus.</p>
+      </li>
+      <li>
+        <span class="cara__nomor">3</span>
+        <h3>Buntu? Buka petunjuknya</h3>
+        <p>Tiap soal punya petunjuk bertingkat dan kunci jawaban. Bukanya bebas — tapi coba
+           mentok dulu sepuluh menit, karena di situ belajarnya terjadi.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="catatan">
+    <h2>Sedikit catatan sebelum mulai</h2>
+    <p>
+      Soal OSN/IOAI KA jarang menanyakan definisi. Yang ditanya biasanya:
+      <em>diberi data seperti ini, model mana yang cocok dan kenapa</em>, atau
+      <em>tulis fungsi yang menghitung ini</em>. Jadi cara membaca modul ini bukan
+      dengan menyorot kalimat penting, tapi dengan mengetik ulang kodenya dan sengaja merusaknya
+      untuk lihat apa yang pecah.
+    </p>
+    <p>
+      Rumus matematika di sini selalu dipasangkan dengan kodenya. Kalau rumusnya bikin pusing,
+      lihat kodenya dulu — biasanya lebih jelas. Kalau kodenya yang bikin pusing, lihat rumusnya.
+      Dua-duanya bilang hal yang sama.
+    </p>
+  </section>
+
+</main>
+
+<footer class="kaki">
+  <p class="kaki__nama">M. Aziz Al Assad, S.T., Gr.</p>
+  <p>Modul OSN KKA · modul belajar mandiri · dijalankan sepenuhnya di browser</p>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/topik-dasar-ml.js"></script>
+<script src="assets/js/topik-neural-network.js"></script>
+<script src="assets/js/topik-computer-vision.js"></script>
+<script src="assets/js/topik-nlp.js"></script>
+<script src="assets/js/umum.js"></script>
+<script src="assets/js/beranda.js"></script>
+</body>
+</html>

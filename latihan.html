@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latihan — Modul OSN KKA</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body class="halaman-latihan">
+
+<header class="bar">
+  <a class="bar__merek" href="index.html">
+    <span class="bar__tanda">◆</span>
+    <span>Modul OSN KKA</span>
+  </a>
+  <div class="bar__jalur" id="jalur"></div>
+  <div class="bar__aksi">
+    <a class="tombol tombol--kecil" id="tautan-materi" href="#">← Materi</a>
+    <button class="tombol-ikon" id="tombol-tema" title="Ganti mode terang/gelap" aria-label="Ganti mode terang/gelap">◐</button>
+  </div>
+</header>
+
+<main>
+  <div class="ruang">
+
+    <section class="panel-soal" id="panel-soal">
+      <nav class="soal-tab" id="soal-tab" aria-label="Daftar soal"></nav>
+      <div class="soal-isi" id="soal-isi"></div>
+    </section>
+
+    <div class="pemisah" id="pemisah" role="separator" aria-orientation="vertical" title="Geser untuk mengatur lebar"></div>
+
+    <section class="panel-kode">
+      <div class="kode-bar">
+        <div class="kode-bar__kiri">
+          <span class="kode-bar__nama" id="nama-berkas">jawaban.py</span>
+          <span class="status-mesin" id="status-mesin"><i></i><span>Python belum dinyalakan</span></span>
+        </div>
+        <div class="kode-bar__kanan">
+          <button class="tombol tombol--kecil" id="tombol-ulang" title="Kembalikan ke kode awal">Reset</button>
+          <button class="tombol tombol--kecil" id="tombol-jalan" title="Ctrl + Enter">Jalankan</button>
+          <button class="tombol tombol--kecil tombol--hijau" id="tombol-periksa" title="Ctrl + Shift + Enter">Periksa jawaban</button>
+        </div>
+      </div>
+
+      <div class="editor-wadah" id="editor-wadah">
+        <textarea id="editor"></textarea>
+      </div>
+
+      <div class="konsol">
+        <div class="konsol__bar">
+          <span class="konsol__judul">Keluaran</span>
+          <button class="tombol-teks" id="tombol-bersih">Bersihkan</button>
+        </div>
+        <div class="konsol__isi" id="konsol"><span class="redup">Tulis kodemu di atas, lalu tekan Jalankan (Ctrl+Enter).</span></div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="kaki kaki--tipis">
+  <p><span class="kaki__nama">M. Aziz Al Assad, S.T., Gr.</span> · Modul OSN KKA</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/closebrackets.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/matchbrackets.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/selection/active-line.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/comment/comment.min.js"></script>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/topik-dasar-ml.js"></script>
+<script src="assets/js/topik-neural-network.js"></script>
+<script src="assets/js/topik-computer-vision.js"></script>
+<script src="assets/js/topik-nlp.js"></script>
+<script src="assets/js/umum.js"></script>
+<script src="assets/js/mesin.js"></script>
+<script src="assets/js/latihan.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# Konfigurasi editor / alat bantu lokal
+.claude/
+.vscode/
+.idea/
+
+# Sampah sistem
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Cache Python (kalau menjalankan server lokal dari folder ini)
+__pycache__/
+*.pyc
